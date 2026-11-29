@@ -10,14 +10,14 @@
 ### 1. Clone the repository
 
 ```bash
-git clone urlhere
-cd thisrepo
+git clone https://github.com/SJS-17/Virtual-Cane-for-Visually-Impaired.git
+cd Virtual-Cane-for-Visually-Impaired
 ```
 
 ### 2. Create a virtual environment
 
 ```bash
-python -m venv venv
+python3 -m venv venv
 ```
 
 ### 3. Activate the virtual environment
